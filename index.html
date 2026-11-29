@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Apology 💗</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(135deg, #ffe5ed, #fff5df);
+  color: #62424b;
+  text-align: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 25px;
+  border-radius: 28px;
+  background: white;
+  border: 2px solid #ffd4df;
+  box-shadow: 0 12px 35px #d9a1b533;
+}
+
+.doodle {
+  font-size: 55px;
+}
+
+h1 {
+  color: #df7897;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+button {
+  border: none;
+  padding: 15px 28px;
+  border-radius: 30px;
+  background: #ed91aa;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #d87591;
+}
+
+button:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #d87591;
+}
+
+#apology, #extra {
+  display: none;
+}
+
+.small {
+  color: #ad8290;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div id="start">
+    <div class="doodle">🐻‍❄️💌</div>
+    <h1>Hey you...</h1>
+
+    <p>I have a tiny something to tell you.</p>
+
+    <button onclick="openApology()">
+      Tap to open 🥺
+    </button>
+
+    <p class="small">
+      P.S. It comes with a little cuteness.
+    </p>
+  </div>
+
+  <div id="apology">
+
+    <div class="doodle">🥺👉👈💗</div>
+
+    <h1>Sowwyyy!</h1>
+
+    <p>
+      I'm genuinely sorry. I didn't mean to upset you,
+      and I never wanted our conversation to make
+      you feel bad.
+    </p>
+
+    <p>
+      Please forgive me. I'll try my best to be
+      more thoughtful and not repeat it.
+    </p>
+
+    <p><b>Can we be okay? 🥹</b></p>
+
+    <div class="doodle">🐥🌷💞</div>
+
+    <p class="small">
+      A little apology, with lots of sincerity.
+    </p>
+
+    <button onclick="showLove()">
+      One more thing...
+    </button>
+
+    <p id="extra">
+      <b>You're important, and I'm truly sorry. 💗</b>
+    </p>
+
+  </div>
+
+</div>
+
+<script>
+
+function openApology() {
+  document.getElementById("start").style.display = "none";
+  document.getElementById("apology").style.display = "block";
+}
+
+function showLove() {
+  document.getElementById("extra").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
